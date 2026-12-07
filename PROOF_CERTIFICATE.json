@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-223e42b336fb",
+  "issued_at_utc": "2026-12-07T13:33:29Z",
+  "topic_id": "ALDOSTERONE-CARDIORENAL",
+  "project": "frontier-metabolic-cardiorenal",
+  "workspace": "2026-12-07-metabolic-aldosterone-cardiorenal",
+  "pdf_filename": "Aldosterone_Synthase_vs_MRA_Cardiorenal_Preprint.pdf",
+  "pdf_sha256": "1995823fafb40e1dfaa1f88a577d01e9e1c1e23ab267d0ac036a786147add38b",
+  "pdf_bytes": 2796315,
+  "preproof_lint_passed": true,
+  "rigor_score": 100,
+  "rigor_grade": "A+",
+  "proof_board": {
+    "proof1_forensics": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "proof2_visual_pdf": "antigravity/gemini-4-neon:xhigh",
+    "proof3_reviewer2_pi": "antigravity/gemini-4-neon:xhigh",
+    "final_signoff": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "independent_families": [
+      "antigravity",
+      "claudeagent"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-metabolic-aldosterone-cardiorenal\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (6 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_leaked_secrets\",\n    "
+}

@@ -1,0 +1,11 @@
+drug_arm,stratum,n_cases_in_stratum,n_with_ps_start_to_stop,start_to_stop_median_days,start_to_stop_iqr_lo,start_to_stop_iqr_hi,n_with_ps_start_to_init_fda_dt,start_to_init_fda_dt_median_days,start_to_init_fda_dt_iqr_lo,start_to_init_fda_dt_iqr_hi,fda_dt_fallback_used,duration_epistemology_note
+BAXDROSTAT,All_PS_Pooled,273,22,9.0,5.2,22.0,34,34.5,18.2,54.8,False,Strictly PS DRUG_SEQ-linked therapy duration (start-to-stop or start-to-INIT_FDA_DT); NOT adverse-event onset latency
+BAXDROSTAT,Cardiorenal_PS_SeqLinked,161,21,10.0,6.0,24.0,30,36.0,18.2,55.8,False,Strictly PS DRUG_SEQ-linked therapy duration (start-to-stop or start-to-INIT_FDA_DT); NOT adverse-event onset latency
+FINERENONE,All_PS_Pooled,918,140,28.0,7.0,92.0,208,66.0,30.8,182.0,False,Strictly PS DRUG_SEQ-linked therapy duration (start-to-stop or start-to-INIT_FDA_DT); NOT adverse-event onset latency
+FINERENONE,Cardiorenal_PS_SeqLinked,441,117,29.0,7.0,101.0,152,66.0,29.8,189.0,False,Strictly PS DRUG_SEQ-linked therapy duration (start-to-stop or start-to-INIT_FDA_DT); NOT adverse-event onset latency
+SPIRONOLACTONE,All_PS_Pooled,801,139,32.0,7.0,93.5,202,115.0,52.0,244.2,False,Strictly PS DRUG_SEQ-linked therapy duration (start-to-stop or start-to-INIT_FDA_DT); NOT adverse-event onset latency
+SPIRONOLACTONE,Cardiorenal_PS_SeqLinked,288,70,35.5,11.0,90.0,96,121.0,62.5,217.5,False,Strictly PS DRUG_SEQ-linked therapy duration (start-to-stop or start-to-INIT_FDA_DT); NOT adverse-event onset latency
+EPLERENONE,All_PS_Pooled,116,18,36.5,17.0,99.8,28,78.5,46.5,277.0,False,Strictly PS DRUG_SEQ-linked therapy duration (start-to-stop or start-to-INIT_FDA_DT); NOT adverse-event onset latency
+EPLERENONE,Cardiorenal_PS_SeqLinked,65,9,38.0,11.0,63.0,15,253.0,61.5,351.5,False,Strictly PS DRUG_SEQ-linked therapy duration (start-to-stop or start-to-INIT_FDA_DT); NOT adverse-event onset latency
+OSILODROSTAT,All_PS_Pooled,590,97,27.0,6.0,69.0,225,148.0,62.0,321.0,False,Strictly PS DRUG_SEQ-linked therapy duration (start-to-stop or start-to-INIT_FDA_DT); NOT adverse-event onset latency
+OSILODROSTAT,Cardiorenal_PS_SeqLinked,0,0,,,,0,,,,False,Strictly PS DRUG_SEQ-linked therapy duration (start-to-stop or start-to-INIT_FDA_DT); NOT adverse-event onset latency
