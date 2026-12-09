@@ -3,7 +3,7 @@
 Passed internal AI review (2026-12-07).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24937747.svg)](https://doi.org/10.5281/zenodo.24937747)
-[![Verified Reproducible](https://github.com/jmbailey-bio/Aldosterone-Synthase-vs-MRA-Cardiorenal/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/Aldosterone-Synthase-vs-MRA-Cardiorenal/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/Aldosterone-Synthase-vs-MRA-Cardiorenal/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/Aldosterone-Synthase-vs-MRA-Cardiorenal/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** Jacob M. Bailey (`Independent Researcher`, ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772), `jacob.michael.bailey@gmail.com`)  
@@ -13,9 +13,9 @@ Passed internal AI review (2026-12-07).
 
 ## Overview
 
-This repository provides a fully reproducible, four-pillar translational pharmacology benchmark comparing **selective aldosterone synthase (`CYP11B2`) inhibition** (FDA-approved May 15, 2026 **baxdrostat / BAXFENDY** versus Cushing dual `CYP11B1`/`CYP11B2` pharmacodynamic benchmark **osilodrostat / ISTURISA**) against **mineralocorticoid receptor (`NR3C2`) antagonism** (**finerenone / KERENDIA** across all three FDA indications [T2DM CKD, HF LVEF ≥ 40%, T1DM CKD], **spironolactone / ALDACTONE**, **eplerenone / INSPRA**, and **balcinrenone / AZD9977**).
+This repository provides a four-pillar translational pharmacology benchmark comparing **selective aldosterone synthase (`CYP11B2`) inhibition** (FDA-approved May 15, 2026 **baxdrostat / BAXFENDY** versus Cushing dual `CYP11B1`/`CYP11B2` pharmacodynamic benchmark **osilodrostat / ISTURISA**) against **mineralocorticoid receptor (`NR3C2`) antagonism** (**finerenone / KERENDIA** across all three FDA indications [T2DM CKD, HF LVEF ≥ 40%, T1DM CKD], **spironolactone / ALDACTONE**, **eplerenone / INSPRA**, and **balcinrenone / AZD9977**).
 
-## Four Reproducible Analytical Pillars
+## Four Analytical Pillars
 
 1. **Pillar 1 — Target Genetics, Clinical Trials, Mendelian Variants & Zero-Overlap Human Transcriptomics (`geo_aldosterone_cardiorenal_atlas.py`)**
    - Fully paginated Open Targets Platform v4 scores across 12 targets and six verified MONDO cardiorenal/endocrine disease IDs plus gnomAD `LOEUF` constraint.
