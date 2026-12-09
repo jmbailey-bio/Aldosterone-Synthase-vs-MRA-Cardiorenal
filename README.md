@@ -1,5 +1,7 @@
 # Aldosterone Synthase Inhibition Versus Mineralocorticoid Receptor Antagonism: Cardiorenal Transcriptomics, FAERS Safety, and Dual-Axis Selectivity
 
+Passed internal AI review (2026-12-07).
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24937747.svg)](https://doi.org/10.5281/zenodo.24937747)
 [![Verified Reproducible](https://github.com/jmbailey-bio/Aldosterone-Synthase-vs-MRA-Cardiorenal/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/Aldosterone-Synthase-vs-MRA-Cardiorenal/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
